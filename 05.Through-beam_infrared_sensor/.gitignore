@@ -1,0 +1,9 @@
+# Auto generate
+build
+mx.scratch
+!.settings
+
+# IDE
+.clangd
+.mxproject
+.vscode
