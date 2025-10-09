@@ -1,0 +1,22 @@
+#ifndef __ROTARY_COUNT_H
+#define __ROTARY_COUNT_H
+
+#include "exti.h"
+
+#define ROTARY_COUNT_PORT GPIOB
+#define ROTARY_COUNT_PIN_A GPIO_PIN_0
+#define ROTARY_COUNT_PIN_B GPIO_PIN_1
+#define ROTARY_COUNT_MODE GPIO_MODE_IT_FALLING
+#define ROTARY_COUNT_PULL GPIO_PULLUP
+#define ROTARY_COUNT_SPEED GPIO_SPEED_FREQ_HIGH
+#define ROTARY_COUNT_PREPRIORITY_A 1
+#define ROTARY_COUNT_SUBPRIORITY_A 1
+#define ROTARY_COUNT_PREPRIORITY_B 1
+#define ROTARY_COUNT_SUBPRIORITY_B 2
+
+extern int16_t RotarySensor_Count;
+
+void RotaryCount_Init(void);
+int16_t RotaryCount_Get(void);
+
+#endif /* __ROTARY_COUNT_H */
