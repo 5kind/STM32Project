@@ -1,0 +1,17 @@
+#ifndef __INFRARED_COUNT_H
+#define __INFRARED_COUNT_H
+
+#include "exti.h"
+
+#define INFRARED_SENSOR_PORT GPIOA
+#define INFRARED_SENSOR_PIN GPIO_PIN_0
+#define INFRARED_SENSOR_MODE GPIO_MODE_IT_RISING
+#define INFRARED_SENSOR_PULL GPIO_NOPULL
+#define INFRARED_SENSOR_SPEED GPIO_SPEED_FREQ_HIGH
+#define INFRARED_SENSOR_PREPRIORITY 1
+#define INFRARED_SENSOR_SUBPRIORITY 1
+
+extern uint16_t InfraredSensor_Count; //计数器
+void InfraredSensor_Init(void);
+
+#endif /* __INFRARED_COUNT_H */
